@@ -1,0 +1,135 @@
+---
+---
+@import "{{ site.theme }}";
+
+/* === Dark Theme Overrides === */
+
+/* Body background & text */
+body {
+  background-color: #0d0d0d; /* very dark background */
+  color: #cccccc; /* slightly gray body text */
+}
+
+/* Sidebar background & title */
+.sidebar {
+  background-color: #121212; /* darker sidebar */
+}
+
+/* Sidebar title (bright white) */
+.sidebar .site-title {
+  color: #ffffff;
+}
+
+/* Sidebar description (slightly gray) */
+.sidebar .site-description {
+  color: #bbbbbb;
+}
+
+/* Links */
+a {
+  color: #1e90ff; /* bright blue links */
+}
+
+a:hover {
+  color: #ffffff;
+}
+
+/* Logo size */
+.sidebar-logo {
+  max-width: 120px;
+  margin-bottom: 15px;
+}
+
+/* Headings in main content */
+h1, h2, h3, h4, h5, h6 {
+  color: #ffffff; /* bright white headings */
+}
+
+/* Paragraphs in main content */
+main p {
+  color: #cccccc; /* slightly gray body text */
+}
+
+/* Sidebar logo */
+.sidebar img {
+  max-width: 120px;
+  border-radius: 50%; /* makes it circular */
+  margin-bottom: 15px;
+  border: none;       /* remove the square outline */
+}
+
+/* Images border for contrast */
+img {
+  border-radius: 6px;
+  border: 2px solid #222;
+}
+
+/* Sidebar links styling */
+.sidebar-links {
+  list-style: none;
+  padding: 0;
+  margin-top: 20px;
+}
+
+.sidebar-links li {
+  margin-bottom: 10px;
+}
+
+.sidebar-links a {
+  color: #ffffff;  /* bright white links */
+  text-decoration: none;
+}
+
+.sidebar-links a:hover {
+  color: #1e90ff;  /* bright blue on hover */
+}
+
+/* Sidebar logo clean circular */
+.sidebar img {
+  display: block;
+  border-radius: 50%;
+  border: none;
+  box-shadow: none;
+  width: 120px;
+  height: 120px;
+  object-fit: cover;
+  margin-bottom: 15px;
+}
+
+.logo {
+  border: none;
+  border-radius: 50%;
+}
+
+strong {
+  color: #dddddd;
+}
+
+.highlight-red {
+  color: #ff4d4d;
+}
+
+.highlight-blue {
+  color: #1e90ff;
+}
+
+.highlight-green {
+  color: #2ecc71;
+}
+
+header .reaction {
+  text-align: center;
+  font-weight: 600;
+  margin-top: 10px;
+  font-size: 24px;
+}
+
+.syracuse-link {
+  color: #FF5F00;   /* Syracuse orange */
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.syracuse-link:hover {
+  text-decoration: underline;
+}
